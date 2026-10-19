@@ -8,6 +8,7 @@ const filters = [
   'All',
   'SQL',
   'Python',
+  'Excel',
   'Tableau',
   'Power BI',
   'Statistics',

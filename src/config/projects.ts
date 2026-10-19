@@ -9,7 +9,7 @@ export const projectsConfig = {
       title: "HR Tableau Dashboard",
       description:
         "An interactive HR Analytics dashboard built in Tableau to explore employee demographics, performance, satisfaction, and attrition. It transforms HR data into clear visual insights to help identify workforce trends and support data-driven decision-making.",
-      href: "https://github.com/AmirHSoukhteh/Tableau-Works",
+      href: "https://github.com/AmirHSoukhteh/Tableau-Works/tree/master/HR%20Dashboard",
       imageUrl: "/assets/images/projects/thumbnail-HR.jpg",
       categories: ["Tableau", "Data Analytics"],
     },
@@ -17,7 +17,7 @@ export const projectsConfig = {
       title: "Sales Tableau Dashboard",
       description:
         "An interactive sales dashboard built to analyze revenue, sales performance, product trends, and regional performance. It turns sales data into actionable insights, helping identify growth opportunities and support data-driven business decisions.",
-      href: "https://github.com/AmirHSoukhteh/Tableau-Works",
+      href: "https://github.com/AmirHSoukhteh/Tableau-Works/blob/master/Sales%20Dashboard/readme.md",
       imageUrl: "/assets/images/projects/thumbnail-sales.jpg",
       categories: ["Tableau", "Data Analytics"],
     },
@@ -28,6 +28,14 @@ export const projectsConfig = {
       href: "https://github.com/AmirHSoukhteh/sql-data-warehouse",
       imageUrl: "/assets/images/projects/thumbnail-datawarehouse.jpg",
       categories: ["SQL", "Data Engineering"],
+    },
+    {
+      title: "Coffee Sales Dashboard",
+      description:
+        "An interactive Excel dashboard for analyzing coffee sales from 2019 to 2022. This project transforms raw order, customer, and product data into visual insights that help explore sales performance, compare coffee types, identify key markets, and understand customer purchasing behavior.",
+      href: "https://github.com/AmirHSoukhteh/excel-works/blob/master/Coffee%20Sales/readme.md",
+      imageUrl: "/assets/images/projects/Excel Coffee Dashboard.PNG",
+      categories: ["Excel", "Data Analytics"],
     },
     {
       title: "SQL Data Exploration & Analytics",
