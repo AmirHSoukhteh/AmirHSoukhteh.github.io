@@ -2,56 +2,82 @@
 @tailwind components;
 @tailwind utilities;
 
+/* Design tokens (RGB channels so Tailwind can apply opacity). */
 :root {
-  --foreground-rgb: 23, 23, 23;
-  --background-rgb: 255, 255, 255;
+  --c-paper: 247 244 238;   /* warm ivory */
+  --c-surface: 238 233 224; /* image placeholders, subtle fills */
+  --c-ink: 28 27 25;        /* near-black */
+  --c-muted: 94 90 82;      /* secondary text, 6.3:1 on paper */
+  --c-rule: 217 210 197;    /* hairlines */
+  --c-accent: 138 59 46;    /* oxblood, links and focus only */
+  color-scheme: light;
 }
 
 .dark {
-  --foreground-rgb: 245, 245, 245;
-  --background-rgb: 10, 10, 10;
+  --c-paper: 23 22 20;
+  --c-surface: 33 31 28;
+  --c-ink: 236 232 224;
+  --c-muted: 165 160 149;
+  --c-rule: 53 50 45;
+  --c-accent: 224 152 132;
+  color-scheme: dark;
 }
 
-html {
-  scroll-behavior: smooth;
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    font-feature-settings: 'kern', 'liga';
+    text-rendering: optimizeLegibility;
+    min-width: 320px;
+  }
+
+  h1, h2, h3 {
+    @apply font-serif font-medium tracking-tight text-ink;
+    text-wrap: balance;
+  }
+
+  p { text-wrap: pretty; }
+
+  ::selection {
+    background: rgb(var(--c-accent) / 0.22);
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--c-accent));
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html { scroll-behavior: smooth; }
+  }
 }
 
-body {
-  color: rgb(var(--foreground-rgb));
-  background: rgb(var(--background-rgb));
-  min-width: 320px;
-}
+@layer components {
+  .wrap {
+    @apply mx-auto w-full max-w-page px-5 sm:px-8;
+  }
 
-::selection {
-  background: rgb(229 231 235);
-  color: rgb(23 23 23);
-}
-
-.dark ::selection {
-  background: rgb(64 64 64);
-  color: rgb(245 245 245);
-}
-
-img {
-  max-width: 100%;
-}
-
-button,
-a {
-  -webkit-tap-highlight-color: transparent;
+  /* Understated text link: ink colour, thin underline that warms to the accent. */
+  .link {
+    @apply text-ink underline decoration-rule decoration-1 underline-offset-[5px] transition-colors duration-200;
+  }
+  .link:hover {
+    @apply text-accent;
+    text-decoration-color: rgb(var(--c-accent));
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
+  *, *::before, *::after {
     animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
-    scroll-behavior: auto !important;
   }
 }

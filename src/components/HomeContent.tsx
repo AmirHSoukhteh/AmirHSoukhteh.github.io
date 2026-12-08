@@ -31,7 +31,7 @@ export default function HomeContent() {
         <div className="max-w-2xl">
 
           <p className="mb-3 text-sm font-medium uppercase tracking-[0.18em] text-neutral-700 dark:text-neutral-300">
-            Data Analyst
+            Data Scientist | Analytics & BI
           </p>
 
           <h1 className="text-3xl font-bold tracking-tight text-neutral-900 dark:text-white sm:text-4xl md:text-5xl">

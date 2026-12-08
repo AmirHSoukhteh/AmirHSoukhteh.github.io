@@ -1,39 +1,22 @@
 export const globalConfig = {
   site: {
-    name: "Your Portfolio Name",
-    author: "AmirH Soukhteh",
-    description: "A brief description of your portfolio website",
-    url: "/"
+    name: "Amir Hossein Soukhteh",
+    role: "Data Analyst",
+    description:
+      "Portfolio of Amir Hossein Soukhteh, a data analyst working with SQL, Python, Excel, Power BI and Tableau.",
+    url: "https://amirhsoukhteh.github.io",
   },
   navigation: {
-    aria: "Main Navigation",
+    aria: "Main navigation",
     items: [
-      {
-        title: "Home",
-        href: "/"
-      },
-      {
-        title: "Projects",
-        href: "/projects"
-      },
-      {
-        title: "About",
-        href: "/about"
-      }
-    ]
+      { title: "Projects", href: "/projects/" },
+      { title: "About", href: "/about/" },
+    ],
   },
-  footer: {
-    aria: "Footer Navigation",
-    date: new Date().toLocaleDateString('en-US', {
-      year: 'numeric',
-      month: 'short',
-      day: '2-digit'
-    }).replace(/ /g, '-').replace(',', ''),
-    social: {
-      telegram: "https://t.me/AHSoukhteh",
-      github: "https://github.com/AmirHSoukhteh",
-      email: "AHSoukhteh@gmail.com",
-      linkedin: "https://www.linkedin.com/in/amir-hossein-soukhteh/"
-    }
-  }
-} as const; 
+  social: [
+    { label: "GitHub", url: "https://github.com/AmirHSoukhteh" },
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/amir-hossein-soukhteh/" },
+    { label: "Telegram", url: "https://t.me/AHSoukhteh" },
+    { label: "Email", url: "mailto:AHSoukhteh@gmail.com" },
+  ],
+} as const;

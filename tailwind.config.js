@@ -1,73 +1,26 @@
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  content: [
-    './src/pages/**/*.{js,ts,jsx,tsx,mdx}',
-    './src/components/**/*.{js,ts,jsx,tsx,mdx}',
-    './src/app/**/*.{js,ts,jsx,tsx,mdx}',
-  ],
+  content: ['./src/**/*.{js,ts,jsx,tsx,mdx}'],
   darkMode: 'class',
   theme: {
     extend: {
-      typography: {
-        DEFAULT: {
-          css: {
-            maxWidth: 'none',
-            color: 'inherit',
-            a: {
-              color: 'inherit',
-              textDecoration: 'none',
-              fontWeight: '500',
-            },
-            strong: {
-              color: 'inherit',
-              fontWeight: '600',
-            },
-            code: {
-              color: 'inherit',
-              fontWeight: '400',
-            },
-            h1: {
-              color: 'inherit',
-            },
-            h2: {
-              color: 'inherit',
-            },
-            h3: {
-              color: 'inherit',
-            },
-            h4: {
-              color: 'inherit',
-            },
-            blockquote: {
-              color: 'inherit',
-            },
-            hr: {
-              borderColor: 'inherit',
-            },
-            ol: {
-              color: 'inherit',
-            },
-            ul: {
-              color: 'inherit',
-            },
-            li: {
-              color: 'inherit',
-            },
-            thead: {
-              color: 'inherit',
-            },
-            tbody: {
-              color: 'inherit',
-            },
-            tr: {
-              borderBottomColor: 'inherit',
-            },
-          },
-        },
+      colors: {
+        paper: 'rgb(var(--c-paper) / <alpha-value>)',
+        surface: 'rgb(var(--c-surface) / <alpha-value>)',
+        ink: 'rgb(var(--c-ink) / <alpha-value>)',
+        muted: 'rgb(var(--c-muted) / <alpha-value>)',
+        rule: 'rgb(var(--c-rule) / <alpha-value>)',
+        accent: 'rgb(var(--c-accent) / <alpha-value>)',
+      },
+      fontFamily: {
+        serif: ['var(--font-serif)', 'Georgia', 'Cambria', 'Times New Roman', 'serif'],
+        sans: ['var(--font-sans)', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'],
+      },
+      maxWidth: {
+        page: '68rem',
+        measure: '40rem',
       },
     },
   },
-  plugins: [
-    require('@tailwindcss/typography'),
-  ],
-} 
+  plugins: [],
+};

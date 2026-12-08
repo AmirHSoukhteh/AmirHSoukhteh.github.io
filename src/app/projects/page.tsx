@@ -1,20 +1,22 @@
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
-import ProjectsContent from "@/components/ProjectsContent";
+import type { Metadata } from 'next';
+import ProjectsList from '@/components/ProjectsList';
+import { projectsConfig } from '@/config/projects';
 
-export default function Projects() {
+export const metadata: Metadata = {
+  title: projectsConfig.title,
+  description: projectsConfig.description,
+  alternates: { canonical: '/projects/' },
+  openGraph: { url: '/projects/', title: projectsConfig.title, description: projectsConfig.description },
+};
+
+export default function ProjectsPage() {
   return (
-    <main className="flex min-h-screen flex-col">
-      <div className="relative flex flex-1 flex-col overflow-hidden">
-        <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
-          <div className="absolute inset-0 bg-[linear-gradient(to_right,#8080800a_1px,transparent_1px),linear-gradient(to_bottom,#8080800a_1px,transparent_1px)] bg-[size:28px_48px]" />
-          <div className="absolute left-1/2 top-0 h-[90vw] w-[90vw] max-h-[1200px] max-w-[1200px] -translate-x-1/2 rounded-full bg-neutral-400 opacity-10 blur-[100px]" />
-        </div>
-
-        <Navbar />
-        <ProjectsContent />
-      </div>
-      <Footer />
-    </main>
+    <>
+      <section className="wrap pb-10 pt-16 md:pt-20">
+        <h1 className="text-[2.25rem] leading-tight md:text-[2.75rem]">{projectsConfig.title}</h1>
+        <p className="mt-5 max-w-measure text-lg leading-relaxed text-muted">{projectsConfig.description}</p>
+      </section>
+      <ProjectsList />
+    </>
   );
 }
