@@ -34,12 +34,12 @@ export default function Navbar() {
         <Link
           href="/"
           className="relative z-50 flex shrink-0 items-center gap-1.5 text-base font-semibold text-black dark:text-white"
-          aria-label={`${globalConfig.site.author} home`}
+          aria-label={`${globalConfig.site.name} home`}
         >
           <span className="text-xl -translate-y-0.5 transition-transform duration-300 group-hover:-rotate-12">
             ✦
           </span>
-          <span className="-translate-y-0.5">{globalConfig.site.author}</span>
+          <span className="-translate-y-0.5">{globalConfig.site.name}</span>
         </Link>
 
         <div className="flex items-center gap-3">

@@ -19,7 +19,7 @@ export default function AboutContent() {
 
             {/* Skills */}
             <div className="mt-7 flex flex-wrap gap-2">
-              {aboutConfig.skills.map((skill) => (
+              {[...aboutConfig.skills.tools, ...aboutConfig.skills.practice].map((skill) => (
                 <span
                   key={skill}
                   className="rounded-full bg-neutral-200 px-3 py-1.5 text-sm text-neutral-700 dark:bg-neutral-800 dark:text-neutral-200"
@@ -51,56 +51,6 @@ export default function AboutContent() {
 
         {/* Left Column */}
         <div className="min-w-0">
-
-          {/* Work Experience */}
-          {/* <div>
-            <h2 className="text-2xl font-bold text-neutral-900 dark:text-neutral-100">
-              {aboutConfig.experience.title}
-            </h2>
-
-            <div className="mt-8">
-              {aboutConfig.experience.items.map((item) => (
-                <div
-                  key={`${item.period}-${item.role}`}
-                  className="relative border-l border-neutral-200 pb-10 pl-10 last:pb-0 dark:border-neutral-700"
-                >
-                  <div className="absolute left-0 top-0 flex h-11 w-11 -translate-x-1/2 items-center justify-center rounded-full border border-neutral-300 bg-white dark:border-neutral-700 dark:bg-neutral-950">
-                    <svg
-                      className="h-6 w-6 text-neutral-700 dark:text-neutral-300"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                      aria-hidden="true"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        strokeWidth={1.5}
-                        d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
-                      />
-                    </svg>
-                  </div>
-
-                  <p className="text-xs font-medium uppercase tracking-[0.15em] text-neutral-400 dark:text-neutral-500">
-                    {item.period}
-                  </p>
-
-                  <h3 className="mt-2 text-lg font-bold text-neutral-900 dark:text-neutral-100">
-                    {item.role}
-                  </h3>
-
-                  <p className="mt-1 text-sm font-medium text-neutral-700 dark:text-neutral-300">
-                    {item.company}
-                  </p>
-
-                  <p className="mt-2 max-w-2xl text-sm leading-6 text-neutral-600 dark:text-neutral-400">
-                    {item.description}
-                  </p>
-                </div>
-              ))}
-            </div>
-          </div> */}
-
           {/* Academic */}
           <div className="mt-16">
             <h2 className="text-2xl font-bold text-neutral-900 dark:text-neutral-100">

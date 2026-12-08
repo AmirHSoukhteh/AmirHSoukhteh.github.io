@@ -78,7 +78,7 @@ export default function ProjectsContent() {
             <div className="absolute inset-0 translate-x-1 translate-y-1 rounded-2xl border border-dashed border-neutral-300 transition-transform duration-300 group-hover:translate-x-2 group-hover:translate-y-2 dark:border-neutral-700" />
 
             <div className="relative rounded-2xl border border-dashed border-neutral-300 bg-white p-3 transition-all duration-300 group-hover:-translate-x-1 group-hover:-translate-y-1 group-hover:shadow-lg dark:border-neutral-700 dark:bg-neutral-950 sm:p-4">
-              <div className="relative aspect-[16/10] overflow-hidden rounded-xl bg-neutral-100 dark:bg-neutral-900">
+              {/* <div className="relative aspect-[16/10] overflow-hidden rounded-xl bg-neutral-100 dark:bg-neutral-900">
                 <Image
                   src={project.imageUrl}
                   alt={project.title}
@@ -86,7 +86,7 @@ export default function ProjectsContent() {
                   sizes="(max-width: 639px) 92vw, (max-width: 1023px) 46vw, 31vw"
                   className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
                 />
-              </div>
+              </div> */}
 
               <div className="mt-4 min-w-0 px-1 pb-1">
                 <div className="flex items-start gap-2">

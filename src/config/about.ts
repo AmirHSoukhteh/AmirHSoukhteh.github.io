@@ -4,6 +4,9 @@ export const aboutConfig = {
   description:
     "I’m a Data Science student with background in mathematics and a growing interest in Data Analytics, Industry works and Machine Learning. I enjoy working with data across different fields and turning complex datasets into meaningful insights. My goal is to understand the data, tell its story, and help people make better, data-driven decisions. I also enjoy the creative side of analytics—designing clear and intuitive dashboards that make insights easier to understand and act on.",
 
+  // 1. ADD THIS MISSING IMAGE PROPERTY (Make sure the file exists in your public folder)
+  image: "/assets/images/profile.jpg",
+
   stats: [
     { value: "10+", label: "Data projects" },
   ],
@@ -18,7 +21,6 @@ export const aboutConfig = {
     ],
   },
 
-  // Kept from the original site but not displayed (the section was commented out there).
   experience: {
     title: "What I Work On",
     items: [
@@ -64,5 +66,21 @@ export const aboutConfig = {
     title: "Contact",
     description:
       "I’m interested in junior and internship opportunities in data professional like Data Analyst, Data Scientist and BI Developer. If you’re working on a data-driven product, team, or project, feel free to get in touch.",
+    
+    // 2. ADD THIS MISSING LINKS OBJECT
+    links: {
+      github: {
+        url: "https://github.com/yourusername",
+        text: "GitHub",
+      },
+      linkedin: {
+        url: "https://linkedin.com/in/yourusername",
+        text: "LinkedIn",
+      },
+      email: {
+        url: "mailto:your.email@example.com",
+        text: "Email",
+      },
+    },
   },
 };

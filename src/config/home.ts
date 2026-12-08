@@ -17,4 +17,7 @@ export const homeConfig = {
     title: "Education",
     more: "More about me",
   },
+  buttons: {
+    myWorks: "My Works", // You can change this text to whatever you prefer
+  },
 } as const;
